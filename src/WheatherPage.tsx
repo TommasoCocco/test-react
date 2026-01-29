@@ -22,6 +22,8 @@ function WheaterPage() {
   const [timelineData, setTimelineData] = useState<HourlyWeather[]>([]);
   const [currentTemp, setCurrentTemp] = useState<number | null>(null);
 
+  /*  const state = useWeatherStore(); */
+
   useEffect(() => {
     const getWeather = async () => {
       try {

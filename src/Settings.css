@@ -14,7 +14,7 @@ label {
     font-weight: bold;
     margin-bottom: 0.3rem;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-betweenù;
 }
 
 input[type="text"], input[type="number"] {
