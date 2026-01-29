@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import type { HourlyWeather } from "./types/domain.ts";
 
 import { Sun, CloudFog, CloudDrizzle } from "lucide-react";
-import { fetchDailyWeather } from "./libs/openmeteo";
+import { fetchDailyWeather } from "./libs/openmeteo.ts";
 
 const getIconForCondition = (condition: string) => {
   switch (condition) {

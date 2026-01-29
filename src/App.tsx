@@ -1,6 +1,6 @@
 import "./App.css";
 import { fetchLast7DaysWeather, fetchDailyWeather } from "./libs/openmeteo";
-import WheatherPage from "./WheaterPage";
+import WheatherPage from "./WheatherPage";
 import Nav from "./Nav";
 
 // Edalab coordinates 45.394240, 11.021696
