@@ -5,6 +5,7 @@ export interface DailyWeather {
 }
 
 export interface HourlyWeather {
+    condition: ReactNode;
     time: string;
     temperature_2m: number;
 }
